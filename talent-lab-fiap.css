@@ -1,48 +1,72 @@
 /* =========================================================
-   TALENT LAB FIAP — PUBLIC JOB BOARD
-   V1
+   TALENT LAB | FIAP
+   Public Job Board — V2
    ========================================================= */
+
+/* ---------- BASE ---------- */
 
 body {
   font-family: Arial, Helvetica, sans-serif !important;
   background: #ffffff !important;
-  color: #222222 !important;
+  color: #242424 !important;
+  margin: 0 !important;
 }
 
+/* ---------- LINKS ---------- */
+
 a {
-  text-decoration: none !important;
   color: #e5005a !important;
+  text-decoration: none !important;
 }
 
 a:hover {
+  color: #b90049 !important;
   text-decoration: none !important;
-  color: #b80048 !important;
 }
+
+
+/* ---------- ÁREA DE BUSCA ---------- */
 
 input[type="text"],
 input[type="search"] {
-  border: 1px solid #e5e5e5 !important;
+  box-sizing: border-box !important;
+  height: 42px !important;
+  border: 1px solid #e2e2e2 !important;
   border-radius: 24px !important;
   background: #ffffff !important;
-  padding: 12px 18px !important;
+  color: #242424 !important;
+  padding: 0 18px !important;
   font-size: 16px !important;
+  box-shadow: none !important;
   outline: none !important;
+}
+
+input[type="text"]::placeholder,
+input[type="search"]::placeholder {
+  color: #777777 !important;
 }
 
 input[type="text"]:focus,
 input[type="search"]:focus {
   border-color: #e5005a !important;
-  box-shadow: 0 0 0 2px rgba(229, 0, 90, 0.10) !important;
+  box-shadow: 0 0 0 3px rgba(229, 0, 90, 0.08) !important;
 }
+
+
+/* ---------- BOTÃO DE BUSCA ---------- */
 
 button,
 input[type="submit"] {
-  background: #e5005a !important;
-  color: #ffffff !important;
+  height: 42px !important;
+  min-width: 72px !important;
+  padding: 0 22px !important;
   border: none !important;
   border-radius: 24px !important;
+  background: #e5005a !important;
+  color: #ffffff !important;
+  font-size: 15px !important;
   font-weight: 600 !important;
-  padding: 10px 24px !important;
+  box-shadow: none !important;
   cursor: pointer !important;
 }
 
@@ -51,19 +75,46 @@ input[type="submit"]:hover {
   background: #c9004f !important;
 }
 
+
+/* ---------- TEXTO GERAL ---------- */
+
+p,
+span,
+div {
+  line-height: 1.45;
+}
+
+
+/* ---------- IMAGENS ---------- */
+
+img {
+  max-width: 100% !important;
+}
+
+
+/* ---------- SEPARADORES ---------- */
+
+hr {
+  border: 0 !important;
+  border-top: 1px solid #eeeeee !important;
+}
+
+
+/* ---------- SCROLLBAR ---------- */
+
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 7px !important;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f5f5f5;
+  background: #f7f7f7 !important;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cfcfcf;
-  border-radius: 8px;
+  background: #c8c8c8 !important;
+  border-radius: 10px !important;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #999999;
+  background: #aaaaaa !important;
 }
