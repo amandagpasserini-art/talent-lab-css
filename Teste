@@ -1,0 +1,38 @@
+/* =========================================================
+   TESTE CSS - TALENT LAB
+   ========================================================= */
+
+/* FUNDO PRETO */
+body {
+  background: #000000 !important;
+}
+
+/* FUNDO DOS PRINCIPAIS CONTAINERS */
+.job_widget,
+.sumlist-rw,
+.sumlist-bd-widget,
+.sumlist-bd2-widget {
+  background: #000000 !important;
+}
+
+/* TÍTULOS VERDES - TESTE */
+h2.sumlist-rw-title-widget,
+h2.sumlist-rw-title-widget a {
+  color: #00ff00 !important;
+}
+
+/* BOTÃO AZUL - TESTE */
+button,
+input[type="submit"] {
+  background: #0000ff !important;
+  border-color: #0000ff !important;
+  color: #ffffff !important;
+}
+
+/* CAMPO AMARELO - TESTE */
+input[type="text"],
+input[type="search"] {
+  background: #ffff00 !important;
+  color: #000000 !important;
+  border: 3px solid #ff0000 !important;
+}
