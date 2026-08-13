@@ -1,0 +1,69 @@
+/* =========================================================
+   TALENT LAB FIAP — PUBLIC JOB BOARD
+   V1
+   ========================================================= */
+
+body {
+  font-family: Arial, Helvetica, sans-serif !important;
+  background: #ffffff !important;
+  color: #222222 !important;
+}
+
+a {
+  text-decoration: none !important;
+  color: #e5005a !important;
+}
+
+a:hover {
+  text-decoration: none !important;
+  color: #b80048 !important;
+}
+
+input[type="text"],
+input[type="search"] {
+  border: 1px solid #e5e5e5 !important;
+  border-radius: 24px !important;
+  background: #ffffff !important;
+  padding: 12px 18px !important;
+  font-size: 16px !important;
+  outline: none !important;
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus {
+  border-color: #e5005a !important;
+  box-shadow: 0 0 0 2px rgba(229, 0, 90, 0.10) !important;
+}
+
+button,
+input[type="submit"] {
+  background: #e5005a !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 24px !important;
+  font-weight: 600 !important;
+  padding: 10px 24px !important;
+  cursor: pointer !important;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background: #c9004f !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfcfcf;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999999;
+}
